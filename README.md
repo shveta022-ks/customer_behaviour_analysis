@@ -1,2 +1,4 @@
 # customer_behaviour_analysis
 This project analyzes customer shopping behavior using an end-to-end data analytics workflow involving Python, PostgreSQL, and Power BI.
+
+Ever wondered how businesses understand what their customers like to buy? This project explores customer shopping behavior using a complete data analytics workflow. Starting with raw customer purchase data, I cleaned and transformed the dataset using Python (Pandas), stored and analyzed it in PostgreSQL using SQL queries, and finally created an interactive Power BI dashboard to visualize key trends and insights. The analysis highlights customer spending patterns, product category performance, subscription behavior, and age-group preferences. Through this project, I gained hands-on experience in data cleaning, SQL analysis, database management, and dashboard development while learning how data can be transformed into meaningful business decisions.
